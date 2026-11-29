@@ -21,6 +21,7 @@
     "FACTUSDT",
     "FONEUSD1",
     "FONEUSDT",
+    "FUSDUSDT",
     "GMEUSDT",
     "GMUSD1",
     "GMUSDT",
@@ -62,6 +63,7 @@
     "XRPCUSDT",
     "XTMUSDT",
     "XXUSDT",
+    "ZANOUSDT",
     "ZEPHUSDT"
   ]
 }
